@@ -3,10 +3,10 @@
 	"version": "0.1.0",
 	"private": true,
 	"license": "MIT",
-	"dependencies": {
-		"react": "^16.7.0",
-		"react-dom": "^16.7.0",
-		"react-scripts": "2.1.1"
+	"author": {
+		"name": "Nolan Kovacik",
+		"email": "noltron000@gmail.com",
+		"url": "https://nebuloid.dev/"
 	},
 	"scripts": {
 		"start": "react-scripts start",
@@ -22,5 +22,10 @@
 		"not dead",
 		"not ie <= 11",
 		"not op_mini all"
-	]
+	],
+	"dependencies": {
+		"react": "^16.7.0",
+		"react-dom": "^16.7.0",
+		"react-scripts": "2.1.1"
+	}
 }
